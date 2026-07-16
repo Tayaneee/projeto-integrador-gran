@@ -1,0 +1,10 @@
+JSON
+{
+  "name": "projeto-integrador",
+  "version": "1.0.0",
+  "description": "Projeto Integrador Gran",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
